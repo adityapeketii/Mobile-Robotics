@@ -1,0 +1,56 @@
+--- Results for: Pose 0, Outlier 10%, Loss cauchy ---
+
+
+Solver Summary (v 2.3.0-eigen-(3.4.0)-lapack-eigensparse-cuda-(13000))
+
+                                     Original                  Reduced
+Parameter blocks                            2                        2
+Parameters                                  7                        7
+Effective parameters                        6                        6
+Residual blocks                         32847                    32847
+Residuals                               65694                    65694
+
+Minimizer                        TRUST_REGION
+
+Dense linear algebra library            EIGEN 
+Trust region strategy     LEVENBERG_MARQUARDT
+                                        Given                     Used
+Linear solver                     DENSE_SCHUR              DENSE_SCHUR
+Threads                                     1                        1
+Linear solver ordering              AUTOMATIC                      1,1
+Schur structure                         2,3,3                    2,3,3
+
+Cost:
+Initial                          1.451570e+05
+Final                            1.535745e+04
+Change                           1.297996e+05
+
+Minimizer iterations                        5
+Successful steps                            5
+Unsuccessful steps                          0
+
+Time (in seconds):
+Preprocessor                         0.009059
+
+  Residual only evaluation           0.060460 (5)
+  Jacobian & residual evaluation     4.049666 (5)
+  Linear solver                      0.007280 (5)
+Minimizer                            4.124962
+
+Postprocessor                        0.000874
+Total                                4.134896
+
+Termination:                      CONVERGENCE (Function tolerance reached. |cost_change|/cost: 1.052740e-10 <= 1.000000e-06)
+
+--- METRICS FOR QUESTION 1.2 ---
+Final reprojection error (RMSE): 58.42055967 px
+Final camera pose error (Translation): 0.00051931 m
+Final camera pose error (Rotation): 0.00004914 deg
+Convergence behavior (Iterations): 5
+Convergence behavior (Converged): Yes
+
+L2 Loss Failure Point Reached: No
+
+Cost vs. Iteration curve saved to: ../results_task_1_2_robustness/pose_0_outlier_10_loss_cauchy_cost_curve.csv
+Per-residual effective weights saved to: ../results_task_1_2_robustness/pose_0_outlier_10_loss_cauchy_weights.csv
+

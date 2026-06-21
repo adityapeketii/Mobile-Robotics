@@ -1,0 +1,62 @@
+--- Results for file: ../data/Correspondences/pose_4.txt ---
+
+
+Solver Summary (v 2.3.0-eigen-(3.4.0)-lapack-eigensparse-cuda-(13000))
+
+                                     Original                  Reduced
+Parameter blocks                            2                        2
+Parameters                                  7                        7
+Effective parameters                        6                        6
+Residual blocks                         37291                    37291
+Residuals                               74582                    74582
+
+Minimizer                        TRUST_REGION
+
+Dense linear algebra library            EIGEN 
+Trust region strategy     LEVENBERG_MARQUARDT
+                                        Given                     Used
+Linear solver                     DENSE_SCHUR              DENSE_SCHUR
+Threads                                     1                        1
+Linear solver ordering              AUTOMATIC                      1,1
+Schur structure                         2,3,3                    2,3,3
+
+Cost:
+Initial                          2.911430e+08
+Final                            1.249385e-07
+Change                           2.911430e+08
+
+Minimizer iterations                        6
+Successful steps                            6
+Unsuccessful steps                          0
+
+Time (in seconds):
+Preprocessor                         0.009944
+
+  Residual only evaluation           0.077510 (6)
+  Jacobian & residual evaluation     5.294957 (6)
+  Linear solver                      0.010203 (6)
+Minimizer                            5.392972
+
+Postprocessor                        0.000871
+Total                                5.403787
+
+Termination:                      CONVERGENCE (Parameter tolerance reached. Relative step_norm: 7.181853e-14 <= 1.000000e-10.)
+
+Estimated Extrinsic [4x4 Matrix]:
+  0.59343861  -0.80487925  -0.00000000  -0.00000000
+  0.33975824   0.25050423   0.90653845  -0.00000001
+ -0.72965399  -0.53797492   0.42212324 171.29923097
+  0.00000000   0.00000000   0.00000000   1.00000000
+
+Ground Truth Extrinsic [4x4 Matrix]:
+  0.59343861  -0.80487925  -0.00000000  -0.00000000
+  0.33975824   0.25050423   0.90653845  -0.00000000
+ -0.72965399  -0.53797492   0.42212324 171.29923096
+  0.00000000   0.00000000   0.00000000   1.00000000
+
+Final Pose (tx, ty, tz):
+-0.00000000 -0.00000001 171.29923097
+Final Pose (qw, qx, qy, qz):
+0.75267292 -0.47979452 0.24235427 0.38019087
+
+-------------------------------------
